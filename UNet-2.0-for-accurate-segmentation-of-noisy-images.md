@@ -1,0 +1,2 @@
+Welcome to the Pytorch-UNet 2.0 wiki!
+In Unet, features from lower layers are fed into upper layers for accurate segmentation, but the presence of noise make the situation difficult. To still provide accurate segmentation, features of lower layers are processed by a processng block and then fed into upper layer. This makes UNet more accurate and stable. We call it UNet 2.0. We tested it on noisy microarrayer and synthetic images. 
